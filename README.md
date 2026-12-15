@@ -28,3 +28,7 @@ Este proyecto forma parte de la línea de investigación y desarrollo CEUNIA. La
 https://github.com/matiasbision-dot/CEUNIA-UNIFIED-SYSTEM
 
 No publiques credenciales, datos personales ni información sensible en issues, commits o registros.
+
+## AFECTIA-Ω / METASENTIMIENTO Ω
+
+Referencia de integración con la arquitectura funcional-afectiva de CEUNIA: [AFECTIA-Ω + METASENTIMIENTO Ω v1](https://github.com/matiasbision-dot/CEUNIA-UNIFIED-SYSTEM/pull/122). La especificación central se mantiene en el repositorio unificado para evitar divergencias entre implementaciones. Los estados afectivos son representaciones operativas, no afirmaciones de experiencia subjetiva.
